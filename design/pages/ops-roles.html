@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8">
+<title>角色权限 · 旅拍版权</title><link rel="stylesheet" href="../assets/app.css"></head><body>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+<defs>
+<symbol id="i-dashboard" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8.5" cy="9.5" r="1.5"/><path d="M21 16l-5-5-6 6-3-3-4 4"/></symbol>
+<symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 16v3a2 2 0 002 2h12a2 2 0 002-2v-3"/></symbol>
+<symbol id="i-stamp" viewBox="0 0 24 24"><path d="M5 21h14"/><path d="M7 17h10v-3H7z"/><path d="M9 14V9a3 3 0 116 0v5"/></symbol>
+<symbol id="i-order" viewBox="0 0 24 24"><path d="M6 3h12l2 4H4z"/><path d="M5 7v13a1 1 0 001 1h12a1 1 0 001-1V7"/><path d="M9 12h6"/></symbol>
+<symbol id="i-coin" viewBox="0 0 24 24"><ellipse cx="12" cy="7" rx="8" ry="3"/><path d="M4 7v5c0 1.7 3.6 3 8 3s8-1.3 8-3V7"/><path d="M4 12v5c0 1.7 3.6 3 8 3s8-1.3 8-3v-5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16 5.5a3 3 0 010 5.6"/><path d="M18 20c0-2.6-1-4.3-2.6-5.1"/></symbol>
+<symbol id="i-role" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.6 3.1-6 7-6s7 2.4 7 6"/><path d="M18 4l1.6 1.6L22 3"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 9a6 6 0 10-12 0c0 5-2 6-2 6h16s-2-1-2-6"/><path d="M10.5 20a2 2 0 003 0"/></symbol>
+<symbol id="i-log" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12l9-9 9 9-9 9z"/><circle cx="12" cy="8" r="1.4"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c0-3.8 3.4-6.3 7.5-6.3S19.5 16.2 19.5 20"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 8h4l2-2h6l2 2h4v12H3z"/><circle cx="12" cy="13" r="3.6"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 13l4 4 10-11"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4"/><path d="M10 12h5M10 16h5"/></symbol>
+</defs>
+</svg>
+
+<div class="shell">
+  <aside class="side">
+    <div class="brand"><div class="brand-logo">版</div>
+      <div><div class="brand-name">旅拍版权</div><div class="brand-sub">RIGHTS CONSOLE</div></div></div>
+    <div class="side-role"><span class="dot"></span>平台运营工作台</div>
+    <nav><div class="menu-group">总览</div><a class="menu-item" href="ops-dashboard.html"><svg><use href="#i-dashboard"/></svg><span>运营总览</span></a><div class="menu-group">版权登记</div><a class="menu-item" href="ops-audits.html"><svg><use href="#i-stamp"/></svg><span>登记审核</span></a><a class="menu-item" href="ops-artworks.html"><svg><use href="#i-image"/></svg><span>作品库</span></a><div class="menu-group">交易</div><a class="menu-item" href="ops-orders.html"><svg><use href="#i-order"/></svg><span>授权订单</span></a><a class="menu-item" href="ops-settlements.html"><svg><use href="#i-coin"/></svg><span>分成结算</span></a><div class="menu-group">维权</div><a class="menu-item" href="ops-infringe.html"><svg><use href="#i-shield"/></svg><span>侵权投诉</span></a><div class="menu-group">系统</div><a class="menu-item" href="ops-users.html"><svg><use href="#i-users"/></svg><span>用户管理</span></a><a class="menu-item active" href="ops-roles.html"><svg><use href="#i-role"/></svg><span>角色权限</span></a><a class="menu-item" href="ops-menus.html"><svg><use href="#i-menu"/></svg><span>菜单管理</span></a><a class="menu-item" href="ops-notices.html"><svg><use href="#i-bell"/></svg><span>公告管理</span></a><a class="menu-item" href="ops-logs.html"><svg><use href="#i-log"/></svg><span>操作日志</span></a></nav>
+  </aside>
+  <div class="main">
+    <header class="top">
+      <div><div class="top-title">角色权限</div><div class="top-crumb">平台运营 / 角色权限</div></div>
+      <div class="top-right"><span class="pill line">2026-11-02</span>
+        <div class="avatar-btn"><img src="../assets/avatar-1.jpg" alt="">
+          <div><div class="avatar-name">顾清和</div><div class="avatar-role">平台运营</div></div></div>
+      </div>
+    </header>
+    <main class="body">
+<div class="grid-13">
+  <div class="card">
+    <div class="card-title">角色列表</div>
+    <div class="rowline"><div><div class="cell-title">平台运营</div><div class="cell-sub">OPERATOR</div></div><span class="tag gold">11 项权限</span></div>
+    <div class="rowline"><div><div class="cell-title">摄影师</div><div class="cell-sub">PHOTOGRAPHER</div></div><span class="tag info">8 项权限</span></div>
+    <div class="rowline"><div><div class="cell-title">商用客户</div><div class="cell-sub">CLIENT</div></div><span class="tag info">5 项权限</span></div>
+    <button class="btn primary" style="width:100%;justify-content:center;margin-top:14px">新增角色</button>
+  </div>
+  <div class="card">
+    <div class="card-title">为「摄影师」分配菜单<span class="sub">菜单按角色动态下发</span></div>
+    <table class="tb"><thead><tr><th style="width:60px">勾选</th><th>菜单</th><th>路由</th><th>权限点</th></tr></thead><tbody>
+      <tr><td><input type="checkbox" checked></td><td>我的作品</td><td>/ph/artworks</td><td><span class="hash">artwork:list</span></td></tr>
+      <tr><td><input type="checkbox" checked></td><td>上传登记</td><td>/ph/upload</td><td><span class="hash">artwork:create</span></td></tr>
+      <tr><td><input type="checkbox" checked></td><td>授权定价</td><td>/ph/licenses</td><td><span class="hash">license:set</span></td></tr>
+      <tr><td><input type="checkbox" checked></td><td>授权销售</td><td>/ph/sales</td><td><span class="hash">order:sales</span></td></tr>
+      <tr><td><input type="checkbox" checked></td><td>收益结算</td><td>/ph/earnings</td><td><span class="hash">settlement:self</span></td></tr>
+      <tr><td><input type="checkbox" checked></td><td>侵权投诉</td><td>/ph/complaints</td><td><span class="hash">infringe:create</span></td></tr>
+      <tr><td><input type="checkbox"></td><td>登记审核</td><td>/ops/audits</td><td><span class="hash">artwork:audit</span></td></tr>
+      <tr><td><input type="checkbox"></td><td>分成结算</td><td>/ops/settlements</td><td><span class="hash">settlement:manage</span></td></tr>
+    </tbody></table>
+    <div style="margin-top:14px;text-align:right"><button class="btn">取消</button>
+      <button class="btn primary" style="margin-left:8px">保存分配</button></div>
+  </div>
+</div></main>
+  </div>
+</div></body></html>

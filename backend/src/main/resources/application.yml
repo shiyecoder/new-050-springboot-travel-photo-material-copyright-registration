@@ -1,0 +1,54 @@
+server:
+  # 通道 2 固定端口（见 pipeline/RUN_PROMPT.md 通道表）
+  port: 8081
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  application:
+    name: lvpai-copyright
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://127.0.0.1:3306/new_050?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+    hikari:
+      maximum-pool-size: 15
+      minimum-idle: 4
+      connection-timeout: 30000
+  servlet:
+    multipart:
+      max-file-size: 20MB
+      max-request-size: 60MB
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+    serialization:
+      write-dates-as-timestamps: false
+
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.nologging.NoLoggingImpl
+  global-config:
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+
+# 业务配置
+app:
+  # 上传根目录：由 UploadPaths 兜底解析，兼容从 backend/ 或项目根启动
+  upload-path: ../uploads
+  jwt:
+    secret: lvpai-copyright-2026-secret-key-hs256-abc-xyz
+    expire-hours: 12
+
+logging:
+  level:
+    com.lvpai: info
+  file:
+    name: logs/app.log
